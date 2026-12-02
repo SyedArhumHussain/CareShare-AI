@@ -57,7 +57,13 @@ router.post('/signin',async(req,res)=>{
         return res.status(422).send({error:"enter email and password"})
     }
 
-    const savedUser = await User.findOne({email:email})
+    let savedUser;
+    try {
+        savedUser = await User.findOne({email:email})
+    } catch (err) {
+        console.log('Error finding user:', err.message);
+        return res.status(503).send({error:'Database is unavailable. Please try again later.'})
+    }
     if(!savedUser){
         return res.status(422).send({error:"inavlid credentials"})
     }

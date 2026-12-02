@@ -9,8 +9,14 @@ const port = process.env.PORT || 4000;
 const bodyParser = require('body-parser');
 console.log('Initializing server...');
 
+// Express 4 does not catch errors thrown by async route handlers. Log them
+// instead of letting one failed request take the whole server down.
+process.on('unhandledRejection', (err) => {
+    console.error('Unhandled promise rejection:', err);
+});
+
 // Connect to database
-require('./db');
+const { dbStatus } = require('./db');
 console.log('Database connection initialized');
 
 // Load models
@@ -60,6 +66,12 @@ console.log('Routes registered successfully');
 app.get('/',(req,res) => {
     res.send({ message: 'Server is running' });
     console.log('Home route accessed');
+});
+
+// Health check: reports whether the database connection is working
+app.get('/health', (req, res) => {
+    const status = dbStatus();
+    res.status(status.database === 'connected' ? 200 : 503).send(status);
 });
 
 // Start server
