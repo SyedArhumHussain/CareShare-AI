@@ -272,10 +272,6 @@ Administrators can:
 * Large Language Models
 * Prescription Information Extraction
 
-### Automation
-
-* n8n
-
 ### Development
 
 * Git
