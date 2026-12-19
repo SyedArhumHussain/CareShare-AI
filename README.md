@@ -90,20 +90,6 @@ Donors can list available medicines, receivers can search and request them, and 
 
 ## 🤖 AI Components
 
-<details open>
-<summary><b>🧾 1. Prescription OCR Pipeline (Click to expand/collapse)</b></summary>
-<br/>
-
-CareShare includes an OCR-based prescription processing system designed to convert handwritten prescription information into structured data.
-
-```mermaid
-flowchart TD
-    A[📄 Prescription Image] --> B[🖼️ Image Preprocessing]
-    B --> C[🔍 OCR Processing]
-    C --> D[📝 Text Extraction]
-    D --> E[📊 Structured Information]
-    E --> F[🛡️ Admin Verification]
-
 ---
 
 # 🧠 AI-Powered Architecture
@@ -203,21 +189,12 @@ The assistant is designed as a **platform-support system**, not as a replacement
 
 CareShare can use location information to improve the connection between medicine donors and receivers.
 
-```text
-Donor
-  │
-  │ Location
-  ▼
-Location Matching
-  │
-  ├───────────────┐
-  │               │
-  ▼               ▼
-Nearby Receiver   Available Medicine
-        │
-        ▼
-   Request / Match
-```
+`flowchart LR
+    D[Donor Location] --> LM{Location Matching}
+    LM --> NR[Nearby Receiver]
+    LM --> AM[Available Medicine]
+    NR --> RM[Request / Match]
+    AM --> RM
 
 This approach can help reduce unnecessary travel and make medicine distribution more efficient.
 
