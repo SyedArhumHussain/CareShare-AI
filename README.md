@@ -43,8 +43,7 @@ Donors can list available medicines, receivers can search and request them, and 
 <div align="center">
 
 ### 🏠 Landing Page & Impact Metrics
-<img src="assets/home-dashboard.png" alt="<img width="1850" height="931" alt="image" src="https://github.com/user-attachments/assets/eec88cfe-1e92-435d-bd3c-b62d8c0efa51" />
-" width="100%" />
+<img src="https://github.com/user-attachments/assets/eec88cfe-1e92-435d-bd3c-b62d8c0efa51" />
 
 <br/><br/>
 
