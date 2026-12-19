@@ -189,12 +189,7 @@ The assistant is designed as a **platform-support system**, not as a replacement
 
 CareShare can use location information to improve the connection between medicine donors and receivers.
 
-`flowchart LR
-    D[Donor Location] --> LM{Location Matching}
-    LM --> NR[Nearby Receiver]
-    LM --> AM[Available Medicine]
-    NR --> RM[Request / Match]
-    AM --> RM
+<img width="1841" height="451" alt="image" src="https://github.com/user-attachments/assets/230406a0-a684-4c6c-9593-8c34db1e7c02" />
 
 This approach can help reduce unnecessary travel and make medicine distribution more efficient.
 
