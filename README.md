@@ -45,33 +45,6 @@ Donors can list available medicines, receivers can search and request them, and 
 ### 🏠 Landing Page & Impact Metrics
 <img src="https://github.com/user-attachments/assets/eec88cfe-1e92-435d-bd3c-b62d8c0efa51" />
 
-<br/><br/>
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>💊 Medicine Donation Form</b><br/>
-      <sub>Location capture & donor intake</sub><br/><br/>
-      <img src="assets/donation-form.png" alt="<img width="1850" height="931" alt="image" src="https://github.com/user-attachments/assets/0ecf920a-a5e0-4e3d-bda0-22d7bf9c5822" />
-" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <b>🔎 Available Medicines Search</b><br/>
-      <sub>Browse & filter verified community medicines</sub><br/><br/>
-      <img src="assets/available-medicines.png" alt="Available Medicines" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <b>🌍 About Us & Our Mission</b><br/>
-      <sub>Connecting surplus medication to those in need across Pakistan</sub><br/><br/>
-      <img src="assets/about-mission.png" alt="Our Mission" width="100%" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
 ---
 
 ## 🚀 Core Features
