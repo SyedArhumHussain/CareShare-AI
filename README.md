@@ -1,41 +1,108 @@
-# 💊 CareShare
+<div align="center">
 
+# 💊 CareShare
 ### AI-Powered Medicine Donation & Healthcare Assistance Platform
 
-CareShare is a **web-based healthcare platform** that connects medicine donors with people who need them, helping reduce medicine waste while making healthcare resources easier to access.
+**CareShare = Medicine Donation + Prescription OCR + AI Assistance + Location Matching**
 
-The platform combines **medicine donation, prescription verification, OCR, AI-powered assistance, location-based matching, and administrative verification** into a single digital ecosystem.
+[![React](https://img.shields.io/badge/Frontend-React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![Node.js](https://img.shields.io/badge/Backend-Node.js%20%2F%20Express-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![AI](https://img.shields.io/badge/AI-OCR%20%7C%20NLP%20%7C%20LLM-FF6F61?style=for-the-badge&logo=openai&logoColor=white)](#-ai-components)
 
-> **CareShare = Medicine Donation + Prescription OCR + AI Assistance + Location Matching**
+[Explore Features](#-core-features) • [View Screenshots](#-dashboard-preview) • [System Architecture](#-system-architecture) • [Workflow](#-end-to-end-workflow) • [Tech Stack](#-technology-stack)
+
+</div>
+
+---
+
+## 📖 Overview
+
+**CareShare** is a web-based healthcare platform that connects medicine donors with people who need them, helping reduce medicine waste while making healthcare resources easier to access.
+
+The platform combines medicine donation, prescription verification, OCR, AI-powered assistance, location-based matching, and administrative verification into a single digital ecosystem.
+
+> [!IMPORTANT]
+> **CareShare integrates multiple AI components** rather than relying on a traditional CRUD-based healthcare application.
 
 ---
 
 ## ✨ Why CareShare?
 
-Millions of usable medicines go to waste while many people struggle to access essential healthcare resources.
-
-**CareShare bridges that gap.**
+Millions of usable medicines go to waste while many people struggle to access essential healthcare resources. **CareShare bridges that gap.**
 
 Donors can list available medicines, receivers can search and request them, and administrators can verify donations and prescription information before completing the process.
 
-The platform is designed around three principles:
+**Our Mission in 3 Principles:**
+♻️ **Reduce Waste** · 🤝 **Connect People** · 🤖 **Automate Verification**
 
-**♻️ Reduce Waste** · **🤝 Connect People** · **🤖 Automate Verification**
+---
+
+## 📸 Dashboard Preview
+
+<div align="center">
+
+### 🏠 Landing Page & Impact Metrics
+<img src="assets/home-dashboard.png" alt="CareShare Home Dashboard - Share Medicines, Save Lives" width="100%" />
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>💊 Medicine Donation Form</b><br/>
+      <sub>Location capture & donor intake</sub><br/><br/>
+      <img src="assets/donation-form.png" alt="Medicine Donation Form" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <b>🔎 Available Medicines Search</b><br/>
+      <sub>Browse & filter verified community medicines</sub><br/><br/>
+      <img src="assets/available-medicines.png" alt="Available Medicines" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>🌍 About Us & Our Mission</b><br/>
+      <sub>Connecting surplus medication to those in need across Pakistan</sub><br/><br/>
+      <img src="assets/about-mission.png" alt="Our Mission" width="100%" />
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
 ## 🚀 Core Features
 
-| Feature                      | Description                                                       |
-| ---------------------------- | ----------------------------------------------------------------- |
-| 💊 **Medicine Donation**     | Donors can upload and manage medicines available for donation     |
-| 🔎 **Medicine Search**       | Receivers can search medicines based on availability and category |
-| 🧾 **Prescription OCR**      | Extracts information from uploaded handwritten prescriptions      |
-| 🤖 **AI Assistants**         | Provides platform assistance and prescription-related automation  |
-| 📍 **Location Matching**     | Helps connect donors and receivers based on location              |
-| 👨‍💼 **Admin Verification** | Administrators review donations and prescription information      |
-| 🔐 **Authentication**        | Secure user registration, login, and role-based access            |
-| 📦 **Medicine Management**   | Tracks medicine details, quantity, expiry, and availability       |
+| Feature | Description |
+| :--- | :--- |
+| 💊 **Medicine Donation** | Donors can upload and manage medicines available for donation |
+| 🔎 **Medicine Search** | Receivers can search medicines based on availability and category |
+| 🧾 **Prescription OCR** | Extracts information from uploaded handwritten prescriptions |
+| 🤖 **AI Assistants** | Provides platform assistance and prescription-related automation |
+| 📍 **Location Matching** | Helps connect donors and receivers based on location |
+| 👨‍💼 **Admin Verification** | Administrators review donations and prescription information |
+| 🔐 **Authentication** | Secure user registration, login, and role-based access |
+| 📦 **Medicine Management** | Tracks medicine details, quantity, expiry, and availability |
+
+---
+
+## 🤖 AI Components
+
+<details open>
+<summary><b>🧾 1. Prescription OCR Pipeline (Click to expand/collapse)</b></summary>
+<br/>
+
+CareShare includes an OCR-based prescription processing system designed to convert handwritten prescription information into structured data.
+
+```mermaid
+flowchart TD
+    A[📄 Prescription Image] --> B[🖼️ Image Preprocessing]
+    B --> C[🔍 OCR Processing]
+    C --> D[📝 Text Extraction]
+    D --> E[📊 Structured Information]
+    E --> F[🛡️ Admin Verification]
 
 ---
 
