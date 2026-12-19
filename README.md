@@ -43,7 +43,7 @@ Donors can list available medicines, receivers can search and request them, and 
 <div align="center">
 
 ### 🏠 Landing Page & Impact Metrics
-<img src="< src="https://github.com/user-attachments/assets/26289ff9-983e-4b5c-b6dd-003977f8629e" />
+<img src="assets/home-dashboard.png" alt="CareShare Home Dashboard - Share Medicines, Save Lives" width="100%" />
 
 <br/><br/>
 
